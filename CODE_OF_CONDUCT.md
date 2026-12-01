@@ -1,12 +1,9 @@
 # Code of Conduct
 
-We are committed to a respectful, welcoming, and collaborative community.
+We are committed to a respectful, inclusive, and constructive project community.
 
-Expected behaviour:
-- Respect all Pulaar/Fulfulde varieties, communities, accents, and writing conventions.
-- Discuss linguistic disagreements constructively and document evidence.
-- Credit contributors and respect their preferred attribution.
-- Do not harass, discriminate, threaten, or disclose private information.
-- Respect consent, copyright, and dataset licences.
+Expected behaviour: be respectful; welcome different dialects and perspectives; give constructive feedback; protect privacy; credit contributors; and resolve disagreements calmly.
 
-Project maintainers may remove content or restrict participation when behaviour violates these standards. For concerns, contact the repository maintainers privately.
+Unacceptable behaviour includes harassment, discrimination, threats, doxxing, and publishing private material without permission.
+
+Project maintainers may remove content or restrict participation when necessary to protect the community. For concerns, contact the repository maintainers privately.

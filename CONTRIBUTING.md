@@ -1,30 +1,20 @@
 # Contributing to PulaarAI
 
-Thank you for helping document and support Mauritanian Pulaar.
+Thank you for helping document Mauritanian Pulaar.
 
-## Before contributing
-- Read `docs/DATA_GOVERNANCE.md`.
-- Do not upload data unless you have confirmed the right to share it for the proposed purpose.
-- Do not include private or identifying speaker information.
-- Preserve the original text; put any normalized form in a separate field.
-- Record the variety, locality (only as precise as safe and consented), script, source, licence, and review status.
+## Contribution principles
+- Respect speakers, communities, dialects, and regional variation.
+- Preserve original wording; do not silently normalize dialect forms.
+- Label uncertainty instead of guessing.
+- Record provenance, permissions, and reviewer status for every dataset.
+- Never submit personal data or recordings without informed consent.
 
-## Good first contributions
-- Add a resource to `docs/RESOURCE_INVENTORY.md` with source and licence information.
-- Review 10–20 vocabulary or sentence records.
-- Propose corrections to transcription or orthography guidelines.
-- Add a topic vocabulary list using `templates/language_records.csv`.
-- Help test the validation script.
+## How to contribute
+1. Check existing issues or open a new issue describing the contribution.
+2. Fork the repository and create a descriptive branch.
+3. Make a focused change and include source/permission metadata.
+4. Run `python scripts/validate_csv.py <csv-file>` for CSV changes.
+5. Open a pull request explaining what changed and how it was checked.
 
-## Language data review
-Where possible, every translation or normalized sentence should receive two independent reviews. Record disagreements rather than silently choosing one answer. Unreviewed machine-generated text must be labelled and must not be used as gold-standard evaluation data.
-
-## Pull requests
-1. Keep changes focused.
-2. Explain the source and reason for each data change.
-3. Include licence and consent evidence where relevant.
-4. Run `python scripts/validate_records.py templates/language_records.csv`.
-5. Do not include large audio files or restricted source materials in a pull request.
-
-## Code of conduct
-Participation is governed by `CODE_OF_CONDUCT.md`.
+## Linguistic review
+Language contributions should identify the variety/region and be reviewed by a competent speaker. AI-generated translations must be labelled as machine-generated and must not be represented as verified human translations.

@@ -5,11 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pulaarai"
 version = "0.1.0"
-description = "Community-led language data tools for Mauritanian Pulaar"
-readme = "README.md"
+description = "Tools and data standards for the PulaarAI language initiative"
 requires-python = ">=3.10"
-license = {file = "LICENSE"}
-authors = [{name = "PulaarAI contributors"}]
+dependencies = []
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

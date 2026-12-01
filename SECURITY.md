@@ -1,7 +1,5 @@
-# Security and sensitive data
+# Security and privacy
 
-Do not commit passwords, API keys, access tokens, private contact details, identity documents, or confidential recordings.
+Do not upload passwords, API keys, access tokens, identity documents, private contact details, or sensitive personal information.
 
-If you discover an exposed secret or sensitive data, do not reproduce it in an issue. Contact the repository maintainers privately and request removal/rotation.
-
-Language recordings require informed consent and documented permitted uses. Keep restricted files outside the public repository.
+Report security concerns privately to the repository maintainers. Do not open a public issue containing exploit details or personal data.
