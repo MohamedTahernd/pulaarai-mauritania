@@ -1,0 +1,1 @@
+Store source manifests, checksums, licence evidence, consent summaries, and dataset cards here. Never store private consent forms or personally identifying data in the public repository.
